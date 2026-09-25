@@ -3,6 +3,7 @@ from abc import ABC, abstractmethod
 
 class Creature(ABC):
     def __init__(self, name: str, c_type: str) -> None:
+        super().__init__()
         self.name = name
         self.c_type = c_type
 

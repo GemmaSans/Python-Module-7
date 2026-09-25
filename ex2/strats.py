@@ -40,9 +40,7 @@ class AggressiveStrategy(BattleStrategy):
                                 "this aggressive strategy")
 
     def is_valid(self, creature: Creature) -> bool:
-        if isinstance(creature, TransformCapability):
-            return True
-        return False
+        return isinstance(creature, TransformCapability)
 
 
 class DefensiveStrategy(BattleStrategy):
@@ -56,6 +54,4 @@ class DefensiveStrategy(BattleStrategy):
                                 "this defensive strategy")
 
     def is_valid(self, creature: Creature) -> bool:
-        if isinstance(creature, HealCapability):
-            return True
-        return False
+        return isinstance(creature, HealCapability)

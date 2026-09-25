@@ -34,9 +34,11 @@ def test_transf(factory: ex1.TransformCreatureFactory) -> None:
 
 
 def main() -> None:
+    print("Testing Creature with healing capability")
     healing_factory = ex1.HealingCreatureFactory()
     test_healing(healing_factory)
     print()
+    print("Testing Creature with transform capability")
     transf_factory = ex1.TransformCreatureFactory()
     test_transf(transf_factory)
 
