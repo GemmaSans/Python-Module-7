@@ -6,22 +6,23 @@ import ex0
 def test_factory(factory: ex0.CreatureFactory) -> None:
     print("Testing factory")
     base = factory.create_base()
-    print(f"{base.describe()}")
-    print(f"{base.attack()}")
+    print(base.describe())
+    print(base.attack())
     evolved = factory.create_evolved()
-    print(f"{evolved.describe()}")
-    print(f"{evolved.attack()}")
+    print(evolved.describe())
+    print(evolved.attack())
 
 
 def test_battle(fire: ex0.CreatureFactory, aqua: ex0.CreatureFactory) -> None:
     print("Testing battle")
     fire_base = fire.create_base()
     aqua_base = aqua.create_base()
-    print(f"{fire_base.describe()}")
+    print(fire_base.describe())
     print(" vs.")
-    print(f"{aqua_base.describe()}")
-    print(f"{fire_base.attack()}")
-    print(f"{aqua_base.attack()}")
+    print(aqua_base.describe())
+    print(" fight!")
+    print(fire_base.attack())
+    print(aqua_base.attack())
 
 
 def main() -> None:
