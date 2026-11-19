@@ -6,7 +6,7 @@ from ex0 import CreatureFactory
 class HealCapability(ABC):
     @abstractmethod
     def heal(self, target: str = "itself") -> str:
-        pass
+        return f"Heal {target}"
 
 
 class Sproutling(Creature, HealCapability):

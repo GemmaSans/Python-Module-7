@@ -25,7 +25,7 @@ def test_battle(fire: ex0.CreatureFactory, aqua: ex0.CreatureFactory) -> None:
     print(aqua_base.attack())
 
 
-def main() -> None:
+if __name__ == "__main__":
     flame_factory = ex0.FlameFactory()
     aqua_factory = ex0.AquaFactory()
     test_factory(flame_factory)
@@ -33,7 +33,3 @@ def main() -> None:
     test_factory(aqua_factory)
     print()
     test_battle(flame_factory, aqua_factory)
-
-
-if __name__ == "__main__":
-    main()

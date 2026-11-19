@@ -37,31 +37,30 @@ def battle(opps: list[tuple[ex0.CreatureFactory,
                 return
 
 
-def main() -> None:
-    flame_factory = ex0.FlameFactory()
-    aqua_factory = ex0.AquaFactory()
-    heal_factory = ex1.HealingCreatureFactory()
-    transf_factory = ex1.TransformCreatureFactory()
-    normal_strat = ex2.NormalStrategy()
-    aggr_strat = ex2.AggressiveStrategy()
-    def_strat = ex2.DefensiveStrategy()
-
-    print("Tournament 0 (basic)")
-    opps = [(flame_factory, normal_strat), (heal_factory, def_strat)]
-    battle(opps)
-    print()
-
-    print("Tournament 1 (error)")
-    opps2 = [(flame_factory, aggr_strat), (heal_factory, def_strat)]
-    battle(opps2)
-    print()
-
-    print("Tournament 2 (multiple)")
-    opps3 = [(aqua_factory, normal_strat),
-             (heal_factory, def_strat),
-             (transf_factory, aggr_strat)]
-    battle(opps3)
-
-
 if __name__ == "__main__":
-    main()
+    try:
+        flame_factory = ex0.FlameFactory()
+        aqua_factory = ex0.AquaFactory()
+        heal_factory = ex1.HealingCreatureFactory()
+        transf_factory = ex1.TransformCreatureFactory()
+        normal_strat = ex2.NormalStrategy()
+        aggr_strat = ex2.AggressiveStrategy()
+        def_strat = ex2.DefensiveStrategy()
+
+        print("Tournament 0 (basic)")
+        opps = [(flame_factory, normal_strat), (heal_factory, def_strat)]
+        battle(opps)
+        print()
+
+        print("Tournament 1 (error)")
+        opps2 = [(flame_factory, aggr_strat), (heal_factory, def_strat)]
+        battle(opps2)
+        print()
+
+        print("Tournament 2 (multiple)")
+        opps3 = [(aqua_factory, normal_strat),
+                 (heal_factory, def_strat),
+                 (transf_factory, aggr_strat)]
+        battle(opps3)
+    except ex2.StrategyError as error:
+        print(error)

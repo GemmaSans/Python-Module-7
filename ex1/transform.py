@@ -9,11 +9,11 @@ class TransformCapability(ABC):
 
     @abstractmethod
     def transform(self) -> str:
-        pass
+        return "Transformation"
 
     @abstractmethod
     def revert(self) -> str:
-        pass
+        return "Revert to base"
 
 
 class Shiftling(Creature, TransformCapability):
