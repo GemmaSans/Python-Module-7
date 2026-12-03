@@ -25,7 +25,7 @@ class NormalStrategy(BattleStrategy):
         return creature.attack()
 
     def is_valid(self, creature: Creature) -> bool:
-        return True
+        return isinstance(creature, Creature)
 
 
 class AggressiveStrategy(BattleStrategy):
